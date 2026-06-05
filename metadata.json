@@ -1,0 +1,6 @@
+{
+  "name": "HairStyle AI Studio",
+  "description": "A professional AI-powered hairstyle preview tool that generates 8 realistic hairstyles from a user image while preserving facial identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
